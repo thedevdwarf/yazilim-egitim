@@ -24,7 +24,7 @@
 # --- BÖLÜM 1: Harf notu ---
 
 # Bu örneği incele:
-puan = 75
+puan = 90
 
 if puan >= 90:
     harf = "AA"
@@ -42,6 +42,7 @@ print(f"Puanın: {puan} → Harf notun: {harf}")
 # TODO 1: puan değişkenini 55, 85, 90 yapıp tekrar çalıştır.
 # Her seferinde doğru harf notu çıkıyor mu?
 
+puan = int(input ("Puanın "))
 
 # --- BÖLÜM 2: Kullanıcıdan puan al ---
 
@@ -49,6 +50,18 @@ print(f"Puanın: {puan} → Harf notun: {harf}")
 # int(input(...)) kullan.
 # Aynı harf notu sistemini uygula.
 
+if puan >= 90:
+    harf = "AA"
+elif puan >= 80:
+    harf = "BA"
+elif puan >= 70:
+    harf = "BB"
+elif puan >= 60:
+    harf = "CB"
+else:
+    harf = "FF"
+
+print(f"Puanın: {puan} → Harf notun: {harf}")
 
 # --- BÖLÜM 3: Hava durumu ---
 
@@ -58,6 +71,15 @@ print(f"Puanın: {puan} → Harf notun: {harf}")
 # 15–24 arası   → "Serin, mont al."
 # 14 ve altı    → "Soğuk, kalın giy."
 
+sıcaklık = int(input("Sıcaklığın "))
+if sıcaklık >= 35:
+    print ("çok sıcak su iç")
+elif sıcaklık >= 25:
+    print ("hava ılık tişört giy")
+elif sıcaklık >= 15:
+    print ("serin hırka giy")
+else:
+    print ("çok soğuk mont giy")
 
 # --- BÖLÜM 4: Gün adı ---
 
