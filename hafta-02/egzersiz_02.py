@@ -87,7 +87,23 @@ else:
 # 1 → "Pazartesi", 2 → "Salı" ... 7 → "Pazar" yazdır.
 # 1–7 dışında bir şey girerse "Geçersiz gün." yazdır.
 
-
+gun = int(input("Kaçıncı gün? "))
+if gun == 1:
+    print ("Pazartesi")
+elif gun == 2:
+    print ("Salı")
+elif gun == 3:
+    print ("Çarşamba")
+elif gun == 4:
+    print ("Perşembe")
+elif gun == 5:
+    print ("Cuma")
+elif gun == 6:
+    print ("Cumartesi")
+elif gun == 7:
+    print ("Pazar")
+else:
+    print ("Geçersiz gün")
 # --- BONUS ---
 # elif yerine iç içe if kullansaydık ne olurdu?
 # Dene ve Claude'a anlat.
